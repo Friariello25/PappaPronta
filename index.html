@@ -326,6 +326,14 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
 .nds{display:flex;align-items:center;gap:12px;margin:8px 0}.ndb{width:40px;height:40px;border-radius:12px;border:0;background:var(--gl);color:var(--g);font-size:22px;font-weight:800;font-family:inherit}.ndn{font-size:30px;font-weight:800;color:var(--g);min-width:38px;text-align:center}
 .btn.wab{background:#25d366;margin-top:10px}.wad{margin-top:10px;font-size:13px}.wad summary{font-weight:700;color:var(--g);padding:6px 0}.wap{background:#dcf8c6;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#111}
 #pWa,#pCopyS,#pHave{display:block;width:100%;margin:8px 0 0;box-sizing:border-box}
+nav button.scan{position:relative}nav button.scan span{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--g),#00897b);margin:-22px auto 2px;box-shadow:0 4px 12px rgba(0,0,0,.3);border:4px solid var(--bg,#f4f8f5)}nav button.scan span svg{filter:brightness(0) invert(1)}
+.hrow{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #edf2ee;flex-wrap:wrap}.hn{flex:1;min-width:130px;font-weight:600;font-size:14px}.age{display:block;font-weight:500;color:var(--mut);font-size:11.5px;margin-top:1px}
+.tg3{display:flex;gap:5px}.tg3 button{border:0;font:inherit;font-size:12px;font-weight:700;padding:6px 10px;border-radius:99px;background:#eef3ef;color:#5b6b64}.tg3 button.on{background:var(--g);color:#fff}.tg3 button.on.fz{background:#0d47a1}.tg3 button:last-child{background:#fdecea;color:#b3261e}
+.adddet{margin-top:12px}.adddet summary{font-weight:700;color:var(--g);padding:8px 0}
+.chk2.hv{opacity:.85}.chk2.hv.on{text-decoration:none}.chk2.hv span{color:var(--mut)}.nob{border:1.5px solid var(--g);background:#fff;color:var(--g);font:inherit;font-size:12px;font-weight:800;padding:6px 10px;border-radius:99px;flex:none}
+.orow{display:flex;align-items:stretch;gap:8px}.orow .psl{flex:1}.eat{width:34px;flex:none;align-self:center;height:34px;border-radius:50%;border:2.5px solid var(--g);background:#fff}.eat.on{background:var(--g);box-shadow:inset 0 0 0 5px #fff}
+.alt2{display:block;width:100%;text-align:left;border:0;background:#fff3cd;color:#8a5a00;font:inherit;font-weight:700;font-size:13px;padding:11px 13px;border-radius:12px;margin:8px 0}
+.owb{margin-bottom:10px}
 
 .lt.n{background:#90a4ae}
 </style>
@@ -338,35 +346,20 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
 
 <main>
   <!-- IN CASA -->
-  <section class="view on" id="v-casa">
-    <div class="card fcard">
-      <div class="pills" id="fTabs"><button class="pill on" data-k="s">🔎 Posso mangiarlo?</button><button class="pill" data-k="m">🍽 Cosa ho mangiato?</button></div>
-      <div id="fBoxS">
-        <div class="sbar"><input type="search" id="fq" placeholder="Posso mangiarlo?" autocomplete="off"><button class="sbi" id="fqBc" type="button" aria-label="Scansiona il codice a barre" title="Scansiona il codice a barre">📦</button><label class="sbi" for="fsCam" title="Scatta la tabella nutrizionale" aria-label="Scatta la tabella nutrizionale">📷</label><label class="sbi" for="fsGal" title="Scegli dalla galleria" aria-label="Scegli dalla galleria">🖼️</label><input type="file" id="fsCam" accept="image/*" capture="environment" style="position:absolute;opacity:0;width:1px;height:1px"><input type="file" id="fsGal" accept="image/*" style="position:absolute;opacity:0;width:1px;height:1px"></div>
-        <div class="sbh">📦 codice a barre · 📷 scatta tabella · 🖼️ galleria</div>
-        <div class="pills" id="fEx" style="margin-top:10px"><button class="pill">banana</button><button class="pill">cachi</button><button class="pill">parmigiano</button><button class="pill">pane</button><button class="pill">uova</button></div>
-        <div id="fOut" style="margin-top:12px"><div class="sub">Scrivi un alimento (es. banana, cachi, parmigiano) e ti dico se va bene.</div></div>
-        <div class="mrow" id="goMeal"><span>🍽 Cosa ho mangiato oggi?</span><b>›</b></div>
-      </div>
-      <div id="fBoxM" style="display:none">
-        <button class="btn sm ghost" id="mBack" type="button" style="margin-top:10px">← Posso mangiarlo?</button>
-        <textarea id="mq" rows="3" placeholder="Es. pasta al pomodoro con parmigiano e una banana" style="width:100%;margin-top:12px"></textarea>
-        <div class="pills" id="mEx" style="margin-top:8px"><button class="pill">pasta al pomodoro con parmigiano e una banana</button><button class="pill">2 uova con pane e prosciutto cotto</button></div>
-        <div class="row" style="margin-top:10px"><select id="mType" style="font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)"><option value="colazione">☕ Colazione</option><option value="spuntino">🍎 Spuntino</option><option value="pranzo" selected>🍝 Pranzo</option><option value="cena">🍲 Cena</option></select></div>
-        <div class="row" style="margin-top:10px"><button class="btn sm" id="mGo">Analizza il pasto</button><button class="btn sm ghost" id="mClr">Pulisci</button></div>
-        <div id="mOut" style="margin-top:12px"></div>
-      </div>
-    </div>
+  <section class="view on" id="v-oggi"><div id="oggi"></div></section>
+  <section class="view" id="v-spesa"><div id="spesa"></div></section>
+  <section class="view" id="v-casa">
     <div class="card first" id="firstStep" style="display:none"></div>
     <div class="card" id="pantryCard">
-      <h2>🏠 Cosa hai in casa?</h2>
-      <p class="sub">Tocca gli alimenti che hai. Le ricette e il menu useranno questi.</p>
+      <h2>🏠 Casa</h2>
+      <p class="sub">Per ogni prodotto scegli Ho, Congelato o Finito. Nulla cambia da solo: decidi tu. La spesa e le ricette usano questi.</p>
       <div class="stat"><b id="nrec">0</b><div id="nrecT"></div></div>
       <div class="row" style="margin-bottom:6px">
         <button class="btn sm" id="goRic">Vedi cosa posso preparare →</button>
         <button class="btn sm ghost" id="clearP">Azzera</button>
       </div>
-      <div id="pantry"></div>
+      <div id="have"></div>
+      <details class="adddet"><summary>➕ Aggiungi dalla lista</summary><div id="pantry"></div></details>
       <div class="catt">➕ Altro <small>alimenti non in elenco</small></div>
       <div class="row"><input type="text" id="cin" placeholder="Es. broccoli surgelati, tacchino…" autocomplete="off"><select id="ccat"><option value="verdura">È una verdura</option><option value="proteina">È una proteina (carne/pesce)</option><option value="cereale">È un cereale</option><option value="legume">È un legume</option><option value="frutta">È frutta</option><option value="latticino">È un latticino</option><option value="altro">Altro</option></select><button class="btn sm" id="cadd">Aggiungi</button><button class="btn sm sec" id="cBc" type="button" title="Scansiona il codice a barre" aria-label="Scansiona il codice a barre">📦 Scansiona</button></div>
       <p class="sub" style="margin:6px 0 0">Scegli cos'è: così “Inventa” può usarlo nelle ricette.</p>
@@ -394,6 +387,24 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
 
   <!-- ETICHETTA -->
   <section class="view" id="v-etic">
+    <div class="card fcard">
+      <div class="pills" id="fTabs"><button class="pill on" data-k="s">🔎 Posso mangiarlo?</button><button class="pill" data-k="m">🍽 Cosa ho mangiato?</button></div>
+      <div id="fBoxS">
+        <div class="sbar"><input type="search" id="fq" placeholder="Posso mangiarlo?" autocomplete="off"><button class="sbi" id="fqBc" type="button" aria-label="Scansiona il codice a barre" title="Scansiona il codice a barre">📦</button><label class="sbi" for="fsCam" title="Scatta la tabella nutrizionale" aria-label="Scatta la tabella nutrizionale">📷</label><label class="sbi" for="fsGal" title="Scegli dalla galleria" aria-label="Scegli dalla galleria">🖼️</label><input type="file" id="fsCam" accept="image/*" capture="environment" style="position:absolute;opacity:0;width:1px;height:1px"><input type="file" id="fsGal" accept="image/*" style="position:absolute;opacity:0;width:1px;height:1px"></div>
+        <div class="sbh">📦 codice a barre · 📷 scatta tabella · 🖼️ galleria</div>
+        <div class="pills" id="fEx" style="margin-top:10px"><button class="pill">banana</button><button class="pill">cachi</button><button class="pill">parmigiano</button><button class="pill">pane</button><button class="pill">uova</button></div>
+        <div id="fOut" style="margin-top:12px"><div class="sub">Scrivi un alimento (es. banana, cachi, parmigiano) e ti dico se va bene.</div></div>
+        <div class="mrow" id="goMeal"><span>🍽 Cosa ho mangiato oggi?</span><b>›</b></div>
+      </div>
+      <div id="fBoxM" style="display:none">
+        <button class="btn sm ghost" id="mBack" type="button" style="margin-top:10px">← Posso mangiarlo?</button>
+        <textarea id="mq" rows="3" placeholder="Es. pasta al pomodoro con parmigiano e una banana" style="width:100%;margin-top:12px"></textarea>
+        <div class="pills" id="mEx" style="margin-top:8px"><button class="pill">pasta al pomodoro con parmigiano e una banana</button><button class="pill">2 uova con pane e prosciutto cotto</button></div>
+        <div class="row" style="margin-top:10px"><select id="mType" style="font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)"><option value="colazione">☕ Colazione</option><option value="spuntino">🍎 Spuntino</option><option value="pranzo" selected>🍝 Pranzo</option><option value="cena">🍲 Cena</option></select></div>
+        <div class="row" style="margin-top:10px"><button class="btn sm" id="mGo">Analizza il pasto</button><button class="btn sm ghost" id="mClr">Pulisci</button></div>
+        <div id="mOut" style="margin-top:12px"></div>
+      </div>
+    </div>
     <div class="card">
       <h2>🏷 Controlla un prodotto</h2>
       <p class="sub">1) Fotografa la tabella e ritaglia solo quella. 2) Controlla i numeri guardando la foto. 3) Fotografa gli ingredienti.</p>
@@ -438,6 +449,8 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
   <!-- SETTIMANA -->
   <section class="view" id="v-pia"><div id="pia"></div></section>
   <section class="view" id="v-sett">
+    <div class="seg2 owb"><button data-go="oggi">Oggi</button><button class="on">Settimana</button></div>
+    <button type="button" class="alt2" data-go="spesa">🛒 Vai alla spesa →</button>
     <div class="card">
       <h2>📅 Menu della settimana</h2>
       <p class="sub">Premi “Genera settimana”: il menu usa soprattutto ciò che hai. Il pesce grasso compare al massimo 1 volta e le uova al massimo 2.</p>
@@ -469,19 +482,22 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
 
   <!-- INFO -->
   <section class="view" id="v-info">
+    <div class="card"><b>📋 Il mio piano</b><p class="sub">Regole, frequenze ed esclusioni del piano della dottoressa.</p><button class="btn sec" id="goPiano" style="width:100%">Apri il piano</button></div>
     <button class="btn sec" id="goSem" style="width:100%;margin-bottom:12px">🚦 Apri il semaforo degli alimenti</button>
     <div id="infoBody"></div>
   </section>
 </main>
 
 <nav>
-  <button data-v="casa" class="on"><span>🏠</span>In casa</button>
-  <button data-v="ric"><span>🍳</span>Ricette</button>
-  <button data-v="pia"><span>📋</span>Piano</button>
-  <button data-v="sett"><span>📅</span>Settimana</button>
-  <button data-v="etic"><span>🏷</span>Etichetta</button>
-  <button data-v="sem" style="display:none"><span>🚦</span>Semaforo</button>
+  <button data-v="oggi" class="on"><span>☀</span>Oggi</button>
+  <button data-v="spesa"><span>🛒</span>Spesa</button>
+  <button data-v="etic" class="scan"><span>🏷</span>Scansiona</button>
+  <button data-v="casa"><span>🏠</span>Casa</button>
   <button data-v="info"><span>👤</span>Profilo</button>
+  <button data-v="pia" style="display:none">Piano</button>
+  <button data-v="sett" style="display:none">Settimana</button>
+  <button data-v="ric" style="display:none">Ricette</button>
+  <button data-v="sem" style="display:none"><span>🚦</span>Semaforo</button>
 </nav>
 
 <div class="ovl" id="ovl"><div class="sheet" id="sheet"></div></div>
@@ -1370,7 +1386,7 @@ function shopMap(){
 function renderShop(){
   var map=shopMap(),keys=Object.keys(map);
   var card=$('#shopCard');
-  card.style.display='block';
+  card.style.display='none';
   if(!keys.length){$('#shop').innerHTML='<div class="empty">🎉 Hai già tutto quello che serve.</div>';return}
   keys.sort(function(a,b){return map[b].n-map[a].n});
   $('#shop').innerHTML=keys.map(function(k){
@@ -2843,14 +2859,17 @@ window.addEventListener('error',function(ev){try{if($('#nfO').classList.contains
 function go(v){
   $$('.view').forEach(function(s){s.classList.remove('on')});
   $('#v-'+v).classList.add('on');
-  var nv=v==='sem'?'info':v==='crea'?'ric':v;
-  document.body.classList.toggle('sub',v!=='casa');
+  var nv=({sem:'info',pia:'oggi',sett:'oggi',ric:'oggi',crea:'oggi'})[v]||v;
+  document.body.classList.toggle('sub',v!=='oggi');
   $$('nav button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-v')===nv)});
   if(v==='crea')renderCrea();
   if(v==='ric')renderRec();
   if(v==='casa')renderPantry();
   if(v==='sett')renderWeek();
   if(v==='pia')renderPia();
+  if(v==='oggi')renderOggi();
+  if(v==='spesa')renderSpesa();
+  if(v==='casa')renderHave();
   if(v==='sem')renderSem();
   window.scrollTo({top:0});
 }
@@ -3287,7 +3306,7 @@ function trText(tags){
 }
 function lookupBc(code){
   var mine=myFoods.filter(function(o){return o.bc===code})[0];
-  if(mine){$('#fq').value=mine.n;go('casa');setFTab('s');foodSearch();toast('Già salvato: '+mine.n);return}
+  if(mine){$('#fq').value=mine.n;go('etic');setFTab('s');foodSearch();toast('Già salvato: '+mine.n);return}
   toast('Cerco il prodotto…');
   var ctl=typeof AbortController!=='undefined'?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},12000);
   fetch(OFF+encodeURIComponent(code)+'.json?fields='+OFFF,ctl?{signal:ctl.signal}:{}).then(function(r){
@@ -3662,6 +3681,7 @@ function rerender(box){
   var t=document.createElement('div');t.innerHTML=nutBlock(r);box.replaceWith(t.firstChild);
   if(typeof renderRec==='function')renderRec();
   if(typeof renderPia==='function'&&$('#v-pia')&&$('#v-pia').classList.contains('on'))renderPia();
+  if(typeof renderOggi==='function'&&$('#v-oggi')&&$('#v-oggi').classList.contains('on'))renderOggi();
 }
 document.addEventListener('click',function(e){
   var box=e.target.closest&&e.target.closest('.nw');if(!box)return;
@@ -3704,7 +3724,7 @@ genHtml=function(r){
 };
 
 /* ---------- PIANO DELLA NUTRIZIONISTA ---------- */
-var renderPia;
+var renderPia,renderOggi,renderSpesa,renderHave;
 (function(){
 Object.assign(NUT,{
 biscotti:[420,8,68,6,13,3,8,.8],marmellata:[110,.4,26,15,.1,0,1,0],pinoli:[673,14,13,3,68,5,3.7,0],semi:[550,25,8,1,45,6,10,0],pistacchi:[560,20,18,8,45,5.5,10,0],
@@ -3854,22 +3874,22 @@ function shopRange(){
   var f=function(x){return DAYS[(x.getDay()+6)%7]+' '+x.getDate()+' '+MESI[x.getMonth()]};
   return shopN()===1?f(a):f(a)+' → '+f(b)}
 var BRN={spremuta:'Arance (per la spremuta)',latte:'Latte senza lattosio Granarolo G+ (bottiglia celeste)',biscotti:'Biscotti integrali o senza zucchero (Misura, Galbusera magretti, Alce Nero, Probios)',marmellata:'Marmellata senza zucchero (Hero o Zuegg Light)',fiocchi_latte:'Fiocchi di latte (Yocca)',cacao:'Cacao amaro (Perugina)',yogurt_greco:'Yogurt greco Fage 0%, 0,1% o 2%',budino:'Budino proteico (Ehrmann, Naturelle Conad o Elite)'};
-function shopAgg(){
-  var A={},nd=shopN();
-  shopDays().forEach(function(d){['c','s','p','m','e'].forEach(function(s){var r=slotRec(d,s);if(!r)return;recNut(r).rows.forEach(function(w){
+function shopAgg(dl){
+  var A={};dl=dl||shopDays();var nd=dl.length;
+  dl.forEach(function(d){['c','s','p','m','e'].forEach(function(s){var r=slotRec(d,s);if(!r)return;recNut(r).rows.forEach(function(w){
     var src=r.ings[w.i],k=src.grp||w.id,cat=(ID[w.id]&&ID[w.id].c)||'dispensa';
     var nm=src.grp||(src.l&&src.g.length===1?src.l:(ID[w.id]?ID[w.id].n:w.l));
     if(BRN[w.id])nm=BRN[w.id];
-    if(!A[k])A[k]={k:k,n:nm,c:cat,g:0,id:w.id};A[k].g+=w.g;
+    if(!A[k])A[k]={k:k,n:nm,c:cat,g:0,id:w.id,ids:[]};A[k].g+=w.g;if(A[k].ids.indexOf(w.id)<0)A[k].ids.push(w.id);
   })})});
   var out=Object.keys(A).map(function(k){return A[k]});
-  out.push({k:'limoni',n:'Limoni (per l\'acqua)',c:'frutta',g:nd,id:'limoni'});
+  out.push({k:'limoni',n:'Limoni (per l\'acqua)',c:'frutta',g:nd,id:'limoni',ids:['limoni']});
   return out;
 }
 var SCATS=[['Carne e pesce',['carni','pesce'],'🥩'],['Latticini e uova',['latticini'],'🥚'],['Verdura e frutta',['verdure','frutta'],'🥦'],['Cereali e legumi',['cereali','legumi'],'🌾'],['Dispensa',['dispensa'],'🧂']];
 function shopModel(only){
-  var A=shopAgg(),sk=PS.sp||{},cats=[];
-  SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1&&!(only&&sk[a.k])});if(!it.length)return;
+  var A=shopAgg(),cats=[];
+  SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1&&!(only&&isCov(a))});if(!it.length)return;
     it.sort(function(a,b){return a.n<b.n?-1:1});cats.push({n:c[0],ic:c[2],items:it.map(function(a){return [a.n,qtyTxt(a.id,a.g)]})})});
   return {cats:cats,water:shopN()*2}
 }
@@ -3894,13 +3914,13 @@ renderPia=function(){
   var el=$('#pia');if(!el)return;
   if(PS&&PS.on&&PS.menu){var stale=false;for(var d0=0;d0<7;d0++)['c','s','p','m','e'].forEach(function(s0){var o0=slotOpt(d0,s0);if(o0&&!optOk(o0))stale=true});if(stale)genMenu()}
   if(!PS||!PS.on){
-    el.innerHTML='<div class="card pcard"><h2>📋 Il piano della nutrizionista</h2><p class="sub">Piano di '+esc(PLAN.doc)+' del '+esc(PLAN.date)+': '+esc(PLAN.title)+'.</p>'
+    el.innerHTML=owBar('sett')+'<div class="card pcard"><h2>📋 Il piano della nutrizionista</h2><p class="sub">Piano di '+esc(PLAN.doc)+' del '+esc(PLAN.date)+': '+esc(PLAN.title)+'.</p>'
      +'<div class="alert g"><b>Cosa succede se lo attivi</b><br>• Glicemia e colesterolo vengono accesi nel profilo.<br>• Gli alimenti da evitare del piano diventano esclusioni.<br>• Ottieni un menu per 7 giorni con le frequenze del piano e la lista della spesa con le quantità.</div>'
      +'<div class="alert y">Le tue allergie e le altre condizioni non vengono toccate. Se hai un\'allergia ai pistacchi, ai pinoli o ai lupini, quei pasti non compaiono.</div>'
      +'<button class="btn" id="pApply">Attiva il piano</button></div>';return;
   }
-  var h='<div class="card pcard"><div class="ph2"><h2>📋 Piano · Dott.ssa Bordignon</h2><p class="sub">'+esc(PLAN.title)+' · '+esc(PLAN.date)+'</p></div>'
-   +'<div class="seg2">'+[['menu','Menu'],['spesa','Spesa'],['regole','Regole']].map(function(t){return '<button type="button" class="'+(PT===t[0]?'on':'')+'" data-pt="'+t[0]+'">'+t[1]+'</button>'}).join('')+'</div></div>';
+  var h=owBar('sett')+'<div class="card pcard"><div class="ph2"><h2>📋 Piano · Dott.ssa Bordignon</h2><p class="sub">'+esc(PLAN.title)+' · '+esc(PLAN.date)+'</p></div>'
+   +'<div class="seg2">'+[['menu','Menu'],['regole','Regole']].map(function(t){return '<button type="button" class="'+(PT===t[0]?'on':'')+'" data-pt="'+t[0]+'">'+t[1]+'</button>'}).join('')+'</div></div>';
   if(PT==='menu'){
     h+='<div class="card"><b>Giorni con il cereale a pranzo (2 a settimana)</b><div class="pdays">'+DAYS.map(function(n,i){return '<button type="button" class="pdb'+(PS.act.indexOf(i)>-1?' on':'')+'" data-pact="'+i+'">'+n+'</button>'}).join('')+'</div><div class="nsm">Sono i giorni in cui fai attività fisica: il piano prevede il cereale (o le patate) solo a pranzo in quei giorni.</div></div>';
     h+='<div class="card"><div class="pdays">'+DAYS.map(function(n,i){return '<button type="button" class="pdb'+(PD===i?' sel':'')+'" data-pd="'+i+'">'+n+'</button>'}).join('')+'</div><h3 style="margin:10px 0 4px">'+DAYL[PD]+'</h3>';
@@ -3914,23 +3934,6 @@ renderPia=function(){
     var cnt={carne:0,pesce:0,fl:0,act:0};for(var d=0;d<7;d++){var oo=slotOpt(d,'e');if(oo)cnt[oo.type]++;var pp=slotOpt(d,'p');if(pp&&pp.act)cnt.act++}
     h+='<div class="card"><b>Frequenze del piano</b><div class="nsm">Cena: carne '+cnt.carne+' (piano 2) · formaggio o legumi '+cnt.fl+' (piano 2) · pesce bianco '+cnt.pesce+' (piano 3)<br>Pranzo con cereale: '+cnt.act+' (piano 2)</div></div>';
     h+='<div class="row"><button class="btn" id="pRegen">🎲 Rigenera la settimana</button><button class="btn sec" id="pCopyM">📋 Copia menu</button></div>';
-  }else if(PT==='spesa'){
-    var A=shopAgg(),sk=PS.sp||{},nd=shopN(),only=!!PS.only;
-    h+='<div class="card"><b>Per quanti giorni?</b><div class="nds"><button type="button" class="ndb" data-ndv="-1">−</button><span class="ndn">'+nd+'</span><button type="button" class="ndb" data-ndv="1">+</button><span class="nsm">giorni (da 1 a 14)</span></div>'
-     +'<div class="pdays">'+[1,3,5,7,10,14].map(function(n){return '<button type="button" class="pdb'+(nd===n?' on':'')+'" data-nd="'+n+'">'+n+'</button>'}).join('')+'</div>'
-     +'<div class="nsm" style="margin-top:8px"><b>Parti da</b></div><div class="pdays">'+DAYS.map(function(n,i){return '<button type="button" class="pdb'+(shopSt()===i?' on':'')+'" data-st="'+i+'">'+n+'</button>'}).join('')+'</div>'
-     +'<div class="nsm">'+shopRange()+(nd>7?'. Oltre 7 giorni il menu si ripete.':'')+'</div></div>';
-    h+='<div class="card"><b>Spesa · '+nd+(nd===1?' giorno':' giorni')+'</b><div class="nsm">Quantità per 1 persona dal menu dei giorni scelti. Cambiano se ritocchi le dosi. Le marche sono quelle scritte dalla dottoressa: se un prodotto cambia ricetta, conta l\'etichetta.</div>';
-    SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1});if(!it.length)return;
-      h+='<h3 class="pcat">'+c[0]+'</h3>';
-      it.sort(function(a,b){return a.n<b.n?-1:1}).forEach(function(a){h+='<button type="button" class="chk2'+(sk[a.k]?' on':'')+'" data-sk="'+esc(a.k)+'"><i></i><span>'+esc(a.n)+'</span><b>'+qtyTxt(a.id,a.g)+'</b></button>'});
-    });
-    h+='<h3 class="pcat">Altro</h3><div class="chk2 st0"><i></i><span>Acqua liscia</span><b>'+(nd*2)+' litri</b></div></div>';
-    h+='<div class="card"><b>Condividi la lista</b><div class="seg2" style="margin:8px 0"><button type="button" class="'+(only?'':'on')+'" data-only="0">Tutta la lista</button><button type="button" class="'+(only?'on':'')+'" data-only="1">Solo quello che manca</button></div>'
-     +'<div class="nsm">"Solo quello che manca" salta le voci che hai spuntato come già in casa.</div>'
-     +'<div class="alert y">Controlla le quantità prima di inviarle: sono calcolate dal menu e valgono per 1 persona.</div>'
-     +'<button class="btn wab" id="pWa">Invia su WhatsApp</button><button class="btn sec" id="pCopyS">Copia il testo</button><button class="btn sec" id="pHave">Segna quello che ho già</button>'
-     +'<details class="wad"><summary>Anteprima del messaggio</summary><div class="wap">'+waPrev(only)+'</div></details></div>';
   }else{
     h+='<div class="card"><b>Regole del piano</b><ul class="pl">'+PLAN.rules.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
     h+='<div class="card"><b>Da evitare</b><ul class="pl no">'+PLAN.avoid.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><div class="nsm">Nell\'app sono esclusioni: "Posso mangiarlo?" le segna "Meglio di no". Le trovi nel Profilo.</div></div>';
@@ -3948,7 +3951,7 @@ function planSheet(d,s){
   if(o.steps.length)h+='<b>Preparazione</b><ol>'+o.steps.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol>';
   var list=V(s==='p'?(o.act?PO.pa:PO.pl):s==='m'?PO.m:s==='s'?PO.s:s==='c'?PO.c:PO.e);
   if(list.length>1)h+='<div class="nport" style="margin-top:12px"><span>Sostituisci con</span><select class="dsel" id="pSwap" data-d="'+d+'" data-s="'+s+'">'+list.map(function(x){return '<option value="'+x.id+'"'+(x.id===o.id?' selected':'')+'>'+esc(x.n)+'</option>'}).join('')+'</select></div>';
-  $('#sheet').innerHTML=h;$('#ovl').classList.add('on');$('#cl').addEventListener('click',function(){closeSheet();renderPia()});
+  $('#sheet').innerHTML=h;$('#ovl').classList.add('on');$('#cl').addEventListener('click',function(){closeSheet();renderPia();refreshUX()});
 }
 function applyPlan(){
   PROF.cond.gly=true;PROF.cond.col=true;
@@ -3967,20 +3970,195 @@ document.addEventListener('click',function(e){
   if((b=t.closest('[data-slot]'))){planSheet(PD,b.getAttribute('data-slot'));return}
   if(t.closest('#pRegen')){PS.seed=(PS.seed*7+13)%90001+11;genMenu();renderPia();return}
   if(t.closest('#pCopyM')){copy(menuTxt());return}
-  if(t.closest('#pCopyS')){var tx0=waTxt(!!PS.only);if(!tx0){toast('Hai già tutto in casa');return}copy(tx0);return}
-  if(t.closest('#pWa')){var tx=waTxt(!!PS.only);if(!tx){toast('Hai già tutto in casa');return}var w=window.open('https://wa.me/?text='+encodeURIComponent(tx),'_blank');if(!w){copy(tx);toast('Non riesco ad aprire WhatsApp: ho copiato il testo')}return}
-  if((b=t.closest('[data-ndv]'))){PS.nd=Math.max(1,Math.min(14,shopN()+(+b.getAttribute('data-ndv'))));PS.sp={};savePS();renderPia();return}
-  if((b=t.closest('[data-nd]'))){PS.nd=+b.getAttribute('data-nd');PS.sp={};savePS();renderPia();return}
-  if((b=t.closest('[data-st]'))){PS.st=+b.getAttribute('data-st');PS.sp={};savePS();renderPia();return}
-  if((b=t.closest('[data-only]'))){PS.only=b.getAttribute('data-only')==='1';savePS();renderPia();return}
-  if((b=t.closest('[data-sk]'))){var key=b.getAttribute('data-sk');PS.sp=PS.sp||{};PS.sp[key]=!PS.sp[key];savePS();renderPia();return}
-  if(t.closest('#pHave')){PS.sp=PS.sp||{};shopAgg().forEach(function(a){if(pantry.has(a.id))PS.sp[a.k]=true});savePS();renderPia();return}
   if(t.closest('#pOff')){PS.on=false;savePS();renderPia();return}
 });
 document.addEventListener('change',function(e){
   var s=e.target;if(!s.id||s.id!=='pSwap')return;
-  var d=+s.getAttribute('data-d'),sl=s.getAttribute('data-s');PS.menu[d][sl]=s.value;savePS();planSheet(d,sl);renderPia();
+  var d=+s.getAttribute('data-d'),sl=s.getAttribute('data-s');PS.menu[d][sl]=s.value;savePS();planSheet(d,sl);renderPia();refreshUX();
 });
+
+/* ===== UX: Oggi / Spesa / Casa collegati ===== */
+var PM=store.get('pmeta',{});
+function savePM(){store.set('pmeta',PM)}
+var EAT=store.get('eaten',{});
+var AUTOC=['carni','pesce','latticini','cereali','legumi','dispensa'];
+function ids0(a){return a.ids||[a.id]}
+function isCov(a){
+  if(PS&&PS.sp&&PS.sp[a.k])return true;
+  if(AUTOC.indexOf(a.c)<0)return false;
+  return ids0(a).some(function(i){return pantry.has(i)});
+}
+function buy(a){
+  if(!PS)return;PS.sp=PS.sp||{};PS.sp[a.k]=true;savePS();
+  var id=ids0(a).filter(function(i){return ID[i]&&usable(i)})[0];
+  if(id&&!pantry.has(id)){pantry.add(id);save()}
+}
+function unbuy(a){
+  if(!PS)return;PS.sp=PS.sp||{};delete PS.sp[a.k];savePS();
+  ids0(a).forEach(function(i){pantry.delete(i);delete PM[i]});save();savePM();
+}
+function ago(id){
+  var m=PM[id];if(!m)return '';var d=Math.floor((Date.now()-m.t)/864e5);
+  return (m.f?'congelato ':'in casa ')+(d<1?'da oggi':d===1?'da 1 giorno':'da '+d+' giorni');
+}
+function todayIdx2(){return (new Date().getDay()+6)%7}
+function owBar(){return '<div class="seg2 owb"><button type="button" data-go="oggi">Oggi</button><button type="button" class="on">Settimana</button></div><button type="button" class="alt2" data-go="spesa">🛒 Vai alla spesa →</button>'}
+function refreshUX(){
+  if(typeof renderOggi==='function')renderOggi();
+  if(typeof renderSpesa==='function')renderSpesa();
+  if(typeof renderHave==='function')renderHave();
+}
+/* ---- Casa ---- */
+renderHave=function(){
+  var el=$('#have');if(!el)return;
+  var now=Date.now(),ch=false;
+  pantry.forEach(function(id){if(!PM[id]){PM[id]={t:now};ch=true}});
+  Object.keys(PM).forEach(function(id){if(!pantry.has(id)){delete PM[id];ch=true}});
+  if(ch)savePM();
+  var ids=Array.from(pantry).filter(function(i){return ID[i]});
+  if(!ids.length){el.innerHTML='<div class="empty">Non hai ancora segnato nulla. Aggiungi dalla lista qui sotto, oppure tocca “Preso” nella Spesa.</div>';return}
+  var h='';
+  CATS.forEach(function(c){
+    var it=ids.filter(function(i){return ID[i].c===c[0]});if(!it.length)return;
+    h+='<div class="catt"><span>'+c[2]+'</span>'+c[1]+' <small>'+it.length+'</small></div>';
+    it.sort(function(a,b){return ID[a].n<ID[b].n?-1:1}).forEach(function(i){
+      var f=PM[i]&&PM[i].f;
+      h+='<div class="hrow"><span class="hn">'+esc(ID[i].n)+'<small class="age">'+ago(i)+'</small></span><span class="tg3">'
+       +'<button type="button" class="'+(f?'':'on')+'" data-hs="h" data-id="'+i+'">Ho</button>'
+       +'<button type="button" class="'+(f?'on fz':'')+'" data-hs="f" data-id="'+i+'">Congelato</button>'
+       +'<button type="button" data-hs="x" data-id="'+i+'">Finito</button></span></div>';
+    });
+  });
+  el.innerHTML=h;
+};
+var _rp=renderPantry;
+renderPantry=function(){_rp();if(typeof renderHave==='function')renderHave()};
+document.addEventListener('click',function(e){
+  var t=e.target,b;if(!t.closest)return;
+  if((b=t.closest('[data-hs]'))&&t.closest('#v-casa')){
+    var id=b.getAttribute('data-id'),k=b.getAttribute('data-hs');
+    if(k==='x'){pantry.delete(id);delete PM[id];save();savePM()}
+    else if(k==='f'){PM[id]={t:Date.now(),f:1};savePM()}
+    else{if(PM[id]&&PM[id].f){PM[id]={t:Date.now()};savePM()}}
+    renderPantry();renderSpesa();renderOggi();return;
+  }
+  if(t.closest('#goPiano')){PT='regole';go('pia');return}
+});
+/* ---- Spesa ---- */
+function freeTxt(only){
+  var map=shopMap(),keys=Object.keys(map);if(!keys.length)return '';
+  return '*🛒 Spesa · menu libero*\n\n'+keys.map(function(k){return '▫️ '+map[k].l}).join('\n')+'\n\n_Quantità: vedi le ricette_';
+}
+function curTxt(){return PS&&PS.on&&PS.menu?waTxt(onlyV()):freeTxt()}
+function onlyV(){return !PS||PS.only!==false}
+renderSpesa=function(){
+  var el=$('#spesa');if(!el)return;
+  var h='';
+  if(PS&&PS.on&&PS.menu){
+    var A=shopAgg(),nd=shopN(),only=onlyV(),need=[],have=[];
+    A.forEach(function(a){(isCov(a)?have:need).push(a)});
+    h+='<div class="card"><h2>🛒 Spesa</h2><b>Per quanti giorni?</b><div class="nds"><button type="button" class="ndb" data-ndv="-1">−</button><span class="ndn">'+nd+'</span><button type="button" class="ndb" data-ndv="1">+</button><span class="nsm">giorni (da 1 a 14)</span></div>'
+     +'<div class="pdays">'+[1,3,5,7,10,14].map(function(n){return '<button type="button" class="pdb'+(nd===n?' on':'')+'" data-nd="'+n+'">'+n+'</button>'}).join('')+'</div>'
+     +'<div class="nsm" style="margin-top:8px"><b>Parti da</b></div><div class="pdays">'+DAYS.map(function(n,i){return '<button type="button" class="pdb'+(shopSt()===i?' on':'')+'" data-st="'+i+'">'+n+'</button>'}).join('')+'</div>'
+     +'<div class="nsm">'+shopRange()+(nd>7?'. Oltre 7 giorni il menu si ripete.':'')+'</div></div>';
+    h+='<div class="card"><b>Da comprare · '+need.length+'</b><div class="nsm">Quantità per 1 persona dal menu. Tocca un prodotto quando lo hai preso: va in Casa. Frutta e verdura le spunti tu, perché cambiano ogni settimana. Le marche sono quelle scritte dalla dottoressa: se un prodotto cambia ricetta, conta l\'etichetta.</div>';
+    if(!need.length)h+='<div class="empty">Hai già tutto quello che serve per questi giorni.</div>';
+    SCATS.forEach(function(c){var it=need.filter(function(a){return c[1].indexOf(a.c)>-1});if(!it.length)return;
+      h+='<h3 class="pcat">'+c[0]+'</h3>';
+      it.sort(function(a,b){return a.n<b.n?-1:1}).forEach(function(a){h+='<button type="button" class="chk2" data-buy="'+esc(a.k)+'"><i></i><span>'+esc(a.n)+'</span><b>'+qtyTxt(a.id,a.g)+'</b></button>'});
+    });
+    h+='<h3 class="pcat">Altro</h3><div class="chk2 st0"><i></i><span>Acqua liscia</span><b>'+(nd*2)+' litri</b></div></div>';
+    if(have.length){
+      h+='<div class="card"><b>Già in casa · '+have.length+'</b><div class="nsm">Li tieni tu: se non li hai più, tocca “Non ce l\'ho” e tornano in “Da comprare”.</div>';
+      have.sort(function(a,b){return a.n<b.n?-1:1}).forEach(function(a){
+        var ag=ids0(a).map(ago).filter(Boolean)[0]||'';
+        h+='<div class="chk2 on st0 hv"><i></i><span>'+esc(a.n)+(ag?'<small class="age">'+ag+'</small>':'')+'</span><b>'+qtyTxt(a.id,a.g)+'</b><button type="button" class="nob" data-unb="'+esc(a.k)+'">Non ce l\'ho</button></div>';
+      });
+      h+='</div>';
+    }
+    h+='<div class="card"><b>Condividi la lista</b><div class="seg2" style="margin:8px 0"><button type="button" class="'+(only?'on':'')+'" data-only="1">Solo da comprare</button><button type="button" class="'+(only?'':'on')+'" data-only="0">Tutta la lista</button></div>'
+     +'<div class="alert y">Controlla le quantità prima di inviarle: sono calcolate dal menu e valgono per 1 persona.</div>'
+     +'<button class="btn wab" id="pWa">Invia su WhatsApp</button><button class="btn sec" id="pCopyS">Copia il testo</button>'
+     +'<details class="wad"><summary>Anteprima del messaggio</summary><div class="wap">'+waPrev(only)+'</div></details></div>';
+  }else if(week){
+    var map=shopMap(),keys=Object.keys(map).sort(function(a,b){return map[b].n-map[a].n});
+    h+='<div class="card"><h2>🛒 Spesa</h2><div class="nsm">Dal menu libero della settimana: solo quello che non hai in casa. Tocca un prodotto quando lo hai preso: va in Casa.</div>';
+    if(!keys.length)h+='<div class="empty">🎉 Hai già tutto quello che serve.</div>';
+    keys.forEach(function(k){h+='<button type="button" class="chk2" data-fbuy="'+esc(k)+'"><i></i><span>'+esc(map[k].l)+'<small class="age">usato in '+map[k].n+(map[k].n>1?' pasti':' pasto')+'</small></span></button>'});
+    h+='</div><div class="card"><b>Condividi la lista</b><button class="btn wab" id="pWa">Invia su WhatsApp</button><button class="btn sec" id="pCopyS">Copia il testo</button></div>';
+  }else{
+    h+='<div class="card"><h2>🛒 Spesa</h2><p class="sub">La lista si crea da sola dal menu. Scegli come vuoi pianificare i pasti.</p>'
+     +'<button class="btn" data-go="pia">📋 Usa il piano della dottoressa</button><button class="btn sec" data-go="sett" style="margin-top:8px">🎲 Genera una settimana libera</button></div>';
+  }
+  el.innerHTML=h;
+};
+document.addEventListener('click',function(e){
+  var t=e.target,b;if(!t.closest||!t.closest('#v-spesa'))return;
+  var findA=function(k){return shopAgg().filter(function(a){return a.k===k})[0]};
+  if((b=t.closest('[data-buy]'))){var a=findA(b.getAttribute('data-buy'));if(a){buy(a);toast('Messo in Casa');refreshUX()}return}
+  if((b=t.closest('[data-unb]'))){var a2=findA(b.getAttribute('data-unb'));if(a2){unbuy(a2);toast('Tornato in “Da comprare”');refreshUX()}return}
+  if((b=t.closest('[data-fbuy]'))){var g=b.getAttribute('data-fbuy').split('|');pantry.add(g.filter(usable)[0]||g[0]);save();toast('Messo in Casa');renderPantry();renderSpesa();renderOggi();return}
+  if(t.closest('#pCopyS')){var x0=curTxt();if(!x0){toast('Hai già tutto in casa');return}copy(x0);return}
+  if(t.closest('#pWa')){var x=curTxt();if(!x){toast('Hai già tutto in casa');return}var w=window.open('https://wa.me/?text='+encodeURIComponent(x),'_blank');if(!w){copy(x);toast('Non riesco ad aprire WhatsApp: ho copiato il testo')}return}
+  if((b=t.closest('[data-ndv]'))){PS.nd=Math.max(1,Math.min(14,shopN()+(+b.getAttribute('data-ndv'))));savePS();renderSpesa();return}
+  if((b=t.closest('[data-nd]'))){PS.nd=+b.getAttribute('data-nd');savePS();renderSpesa();return}
+  if((b=t.closest('[data-st]'))){PS.st=+b.getAttribute('data-st');savePS();renderSpesa();return}
+  if((b=t.closest('[data-only]'))){PS.only=b.getAttribute('data-only')==='1';savePS();renderSpesa();return}
+});
+/* ---- Oggi ---- */
+function isoDay(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function missingTomorrow(){
+  if(!PS||!PS.on||!PS.menu)return null;
+  return shopAgg([(todayIdx2()+1)%7]).filter(function(a){return a.k!=='limoni'&&!isCov(a)}).length;
+}
+renderOggi=function(){
+  var el=$('#oggi');if(!el)return;
+  var di=todayIdx2(),now=new Date(),h='',eat=EAT[isoDay()]||{};
+  h+='<div class="card"><h2>Oggi · '+DAYL[di]+' '+now.getDate()+' '+MESI[now.getMonth()]+'</h2>'
+   +'<div class="nsm">'+((PS&&PS.on&&PS.menu)?'Piano '+esc(PLAN.doc):(week?'Menu libero della settimana':'Nessun menu scelto'))+'</div>'
+   +'<div class="seg2 owb" style="margin-top:8px"><button type="button" class="on">Oggi</button><button type="button" data-go="'+((PS&&PS.on&&PS.menu)?'pia':'sett')+'">Settimana</button></div></div>';
+  if(PS&&PS.on&&PS.menu){
+    var tk=0;
+    h+='<div class="card">';
+    ['c','s','p','m','e'].forEach(function(s){
+      var o=slotOpt(di,s);if(!o){h+='<div class="psl"><b>'+SLOTN[s]+'</b><span class="t">Nessuna opzione adatta al tuo profilo</span></div>';return}
+      var r=slotRec(di,s),N=recNut(r);tk+=N.T.k;
+      h+='<div class="orow"><button type="button" class="psl" data-oslot="'+s+'"><b>'+SLOTN[s]+'</b><span><strong>'+esc(o.n)+'</strong><small>'+esc(rowsTxt(r))+'</small></span><em>'+Math.round(N.T.k)+' kcal</em></button><button type="button" class="eat'+(eat[s]?' on':'')+'" data-eat="'+s+'" aria-label="Mangiato"></button></div>';
+    });
+    h+='<div class="dtot">Totale di oggi: circa '+Math.round(tk)+' kcal <small>Stima dalle quantità del piano.</small></div></div>';
+    var mt=missingTomorrow();
+    if(mt>0)h+='<button type="button" class="alt2" data-go="spesa">Domani ti mancano '+mt+(mt===1?' prodotto':' prodotti')+' → Spesa</button>';
+  }else if(week){
+    h+='<div class="card">';
+    MEALS.forEach(function(m){
+      var r=recByName(week[di][m[0]]);
+      h+='<div class="orow"><button type="button" class="psl" data-orec="'+(r?esc(r.n):'')+'"><b>'+m[2]+' '+m[1]+'</b><span><strong>'+(r?esc(r.n):'—')+'</strong></span></button><button type="button" class="eat'+(eat[m[0]]?' on':'')+'" data-eat="'+m[0]+'" aria-label="Mangiato"></button></div>';
+    });
+    h+='</div>';
+  }else{
+    h+='<div class="card"><p class="sub">Scegli come vuoi pianificare i pasti: da qui la spesa si crea da sola.</p><button class="btn" data-go="pia">📋 Usa il piano della dottoressa</button><button class="btn sec" data-go="sett" style="margin-top:8px">🎲 Genera una settimana libera</button></div>';
+  }
+  h+='<button type="button" class="btn sec" data-go="ric" style="width:100%;margin-top:4px">🍳 Sfoglia le ricette</button>';
+  el.innerHTML=h;
+};
+document.addEventListener('click',function(e){
+  var t=e.target,b;if(!t.closest||!t.closest('#v-oggi'))return;
+  if((b=t.closest('[data-oslot]'))){planSheet(todayIdx2(),b.getAttribute('data-oslot'));return}
+  if((b=t.closest('[data-orec]'))){var n=b.getAttribute('data-orec');if(n)openRec(n);return}
+  if((b=t.closest('[data-eat]'))){var k=isoDay(),s=b.getAttribute('data-eat');EAT[k]=EAT[k]||{};EAT[k][s]=!EAT[k][s];
+    Object.keys(EAT).sort().slice(0,-14).forEach(function(o){delete EAT[o]});store.set('eaten',EAT);renderOggi();return}
+});
+
+/* ---- giro iniziale ---- */
+var TOUR=[['Oggi','Qui vedi i pasti di oggi. Tocca un pasto per ricetta, dosi e macro. Con il tasto Settimana vedi tutto il menu.'],['Spesa e Casa','La spesa si crea da sola dal menu. Tocca un prodotto quando lo hai preso: va in Casa. In Casa scegli Ho, Congelato o Finito: nulla cambia da solo.'],['Scansiona','Il tasto al centro controlla etichette e codici a barre e ti dice se un prodotto va bene per te. Le ricette sono dentro i pasti, e le sfogli da “Sfoglia le ricette” in Oggi.']];
+function tour(i){
+  var T=TOUR[i];
+  $('#sheet').innerHTML='<button class="x" id="tourX">✕</button><div class="nsm" style="margin-bottom:6px">Novità · '+(i+1)+' di '+TOUR.length+'</div><h2 style="margin:0 0 8px">'+T[0]+'</h2><p class="sub" style="font-size:15px;line-height:1.5">'+T[1]+'</p><button class="btn" id="tourN">'+(i<TOUR.length-1?'Avanti':'Ho capito')+'</button>';
+  $('#ovl').classList.add('on');
+  $('#tourX').addEventListener('click',function(){store.set('tour2',1);closeSheet()});
+  $('#tourN').addEventListener('click',function(){if(i<TOUR.length-1)tour(i+1);else{store.set('tour2',1);closeSheet()}});
+}
+setTimeout(function(){try{if(PROF&&PROF.done&&!store.get('tour2',0))tour(0)}catch(e){}},500);
 
 })();
 
@@ -3990,6 +4168,7 @@ $('#nf_cat').addEventListener('change',function(){$('#nfCatW').style.display='no
 tagFoods();applyProfile();renderHeader();renderInfo();
 renderPantry();renderRec();renderSem();renderCrea();renderFields();renderIng();
 renderWeek();
+renderHave();renderSpesa();renderOggi();
 setFTab('s');
 if(!PROF.done)openProf(false,1);
 })();
