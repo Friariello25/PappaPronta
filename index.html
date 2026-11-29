@@ -323,6 +323,9 @@ nav button span{display:flex;align-items:center;justify-content:center;height:24
 .psl{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;border:0;border-bottom:1px solid #edf2ee;background:none;padding:10px 0;font-family:inherit;color:inherit}.psl>b{width:74px;flex:none;color:var(--g);font-size:13px}.psl>span{flex:1;font-size:14px}.psl small{display:block;color:var(--mut);font-size:11.5px;margin-top:2px}.psl em{font-style:normal;color:var(--mut);font-size:12px;white-space:nowrap}
 .pcat{margin:12px 0 4px;font-size:14px;color:var(--g)}.chk2{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid #edf2ee;background:none;padding:9px 0;font-size:14px;font-family:inherit;color:inherit}.chk2 i{width:20px;height:20px;border:2px solid var(--g);border-radius:6px;flex:none}.chk2.on i{background:var(--g)}.chk2.on span{text-decoration:line-through;color:var(--mut)}.chk2 span{flex:1}.chk2 b{font-size:13px;white-space:nowrap}
 .pl{margin:6px 0 0;padding-left:18px;font-size:13.5px}.pl li{margin:3px 0}.pl.no li::marker{color:#b3261e}
+.nds{display:flex;align-items:center;gap:12px;margin:8px 0}.ndb{width:40px;height:40px;border-radius:12px;border:0;background:var(--gl);color:var(--g);font-size:22px;font-weight:800;font-family:inherit}.ndn{font-size:30px;font-weight:800;color:var(--g);min-width:38px;text-align:center}
+.btn.wab{background:#25d366;margin-top:10px}.wad{margin-top:10px;font-size:13px}.wad summary{font-weight:700;color:var(--g);padding:6px 0}.wap{background:#dcf8c6;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#111}
+#pWa,#pCopyS,#pHave{display:block;width:100%;margin:8px 0 0;box-sizing:border-box}
 
 .lt.n{background:#90a4ae}
 </style>
@@ -3729,10 +3732,10 @@ function CER(q){return X(PCE,q,'Riso integrale, farro, pasta integrale o quinoa'
 function OPT(id,meal,type,n,ings,steps,o){var r={id:id,n:n,meals:[meal],meal:meal,type:type,t:10,ings:ings,steps:steps||[],flags:[],plan:true,tip:''};if(o)for(var k in o)r[k]=o[k];return r}
 var PO={c:[],s:[],pa:[],pl:[],m:[],e:[]};
 PO.c=[
-OPT('c1','colazione','x','Spremuta con biscotti integrali',[X(['spremuta','succo_mirtillo'],'200 ml','Spremuta di arancia o succo di mirtillo senza zuccheri'),X(['biscotti'],'35 g (4 biscotti)','Biscotti integrali o all\'avena')],['In alternativa tè o tisana senza zucchero con limone.']),
-OPT('c2','colazione','x','Caffè e latte con biscotti senza zucchero',[X(['latte'],'100 ml','Latte senza lattosio (con caffè)'),X(['biscotti'],'40 g (5-6 biscotti)','Biscotti senza zucchero')],['Caffè con latte senza lattosio, senza zucchero.']),
-OPT('c3','colazione','x','Fette biscottate con ricotta e marmellata',[X(['fette_int'],'2 fette (18 g)','Fette biscottate integrali'),X(['ricotta'],'15 g','Ricotta light'),X(['marmellata'],'20 g','Marmellata senza zucchero'),X(['te'],'200 ml','Tè o tisana senza zucchero')],['Spalma la ricotta sulle fette e aggiungi la marmellata.']),
-OPT('c4','colazione','x','Yogurt greco con pinoli, avena e mela',[X(['yogurt_greco'],'150 g','Yogurt magro greco 0% o 2%'),X(['pinoli','semi'],'10 g','Pinoli o semi (zucca, chia, canapa)'),X(['avena'],'20 g','Fiocchi di avena (2 cucchiai)'),X(['mele','frutti_bosco'],'100 g','Mela in pezzi o mirtilli')],['Mescola lo yogurt con i fiocchi e aggiungi frutta, pinoli o semi e cannella.']),
+OPT('c1','colazione','x','Spremuta con biscotti integrali',[X(['spremuta','succo_mirtillo'],'200 ml','Spremuta di arancia o succo di mirtillo senza zuccheri'),X(['biscotti'],'35 g (4 biscotti)','Biscotti integrali (Misura, Galbusera magretti) o all\'avena (Alce Nero)')],['In alternativa tè o tisana senza zucchero con limone.']),
+OPT('c2','colazione','x','Caffè e latte con biscotti senza zucchero',[X(['latte'],'100 ml','Latte senza lattosio Granarolo G+ (bottiglia celeste), con caffè'),X(['biscotti'],'40 g (5-6 biscotti)','Biscotti senza zucchero (Probios o Misura)')],['Caffè con latte senza lattosio, senza zucchero.']),
+OPT('c3','colazione','x','Fette biscottate con ricotta e marmellata',[X(['fette_int'],'2 fette (18 g)','Fette biscottate integrali'),X(['ricotta'],'15 g','Ricotta light'),X(['marmellata'],'20 g','Marmellata senza zucchero (Hero o Zuegg Light)'),X(['te'],'200 ml','Tè o tisana senza zucchero')],['Spalma la ricotta sulle fette e aggiungi la marmellata.']),
+OPT('c4','colazione','x','Yogurt greco con pinoli, avena e mela',[X(['yogurt_greco'],'150 g','Yogurt magro greco Fage 0% o 2%'),X(['pinoli','semi'],'10 g','Pinoli o semi (zucca, chia, canapa)'),X(['avena'],'20 g','Fiocchi di avena (2 cucchiai)'),X(['mele','frutti_bosco'],'100 g','Mela in pezzi o mirtilli')],['Mescola lo yogurt con i fiocchi e aggiungi frutta, pinoli o semi e cannella.']),
 OPT('c5','colazione','x','Yogurt Fage Trublend',[X(['yogurt_frutta'],'150 g','Yogurt Fage Trublend (gusto a scelta)')],['Gusto a scelta.'])
 ];
 PO.s=[
@@ -3759,9 +3762,9 @@ OPT('pl8','pranzo','uova','Frittata di albumi con verdure',[X(['albumi'],'200 g'
 OPT('pl9','pranzo','uova','Insalata con 2 uova sode',[X(['uova'],'120 g (2 uova)','Uova sode'),VEG('150 g','Insalata e verdure crude'),OIL()],['Cuoci le uova per 9 minuti e servile sull\'insalata.'])
 ];
 PO.m=[
-OPT('m1','spuntino','x','Budino proteico',[X(['budino'],'200 g','Budino proteico (Ehrmann o a base di albume)')],['Marca indicativa: controlla l\'etichetta.']),
+OPT('m1','spuntino','x','Budino proteico',[X(['budino'],'200 g','Budino proteico (Ehrmann, Naturelle Conad o Elite)')],['Marca indicativa: controlla l\'etichetta.']),
 OPT('m2','spuntino','x','Porridge di avena con frutta',[X(['avena'],'40 g','Fiocchi di avena'),X(['latte'],'150 ml','Latte (o acqua)'),FRU('100 g')],['Cuoci i fiocchi nel latte o in acqua per 5 minuti.','Guarnisci con la frutta fresca; stevia facoltativa.']),
-OPT('m3','spuntino','x','Pudding allo yogurt greco e banana',[X(['yogurt_greco'],'85 g (mezzo vasetto)','Yogurt greco 0,1%'),X(['banana'],'50 g','Mezza banana'),X(['crusca'],'20 g (2 cucchiai)','Crusca di avena'),X(['cacao'],'5 g','Cacao amaro'),X(['latte_avena'],'100 ml','Latte di avena (o cocco)'),X(['olio_cocco'],'10 g (1 cucchiaio)','Olio di cocco')],['Mescola tutti gli ingredienti e lascia riposare in frigo.']),
+OPT('m3','spuntino','x','Pudding allo yogurt greco e banana',[X(['yogurt_greco'],'85 g (mezzo vasetto)','Yogurt greco Fage 0,1%'),X(['banana'],'50 g','Mezza banana'),X(['crusca'],'20 g (2 cucchiai)','Crusca di avena'),X(['cacao'],'5 g','Cacao amaro (Perugina)'),X(['latte_avena'],'100 ml','Latte di avena (o cocco)'),X(['olio_cocco'],'10 g (1 cucchiaio)','Olio di cocco')],['Mescola tutti gli ingredienti e lascia riposare in frigo.']),
 OPT('m4','spuntino','x','Parmigiano stagionato e mela',[X(['parmigiano'],'20 g','Parmigiano 36 mesi'),X(['mele'],'150 g','Mela')],[]),
 OPT('m5','spuntino','x','Crudità di verdure',[X(['finocchi'],'80 g','Finocchio'),X(['cetrioli'],'80 g','Cetrioli'),X(['carote'],'80 g','Carote'),X(['sedano'],'60 g','Sedano')],['Taglia le verdure a bastoncini.']),
 OPT('m6','spuntino','x','Olive verdi e succo di ananas o mela',[X(['olive'],'25 g (5 olive)','Olive verdi'),X(['succo_ananas','mele'],'150 g','Succo di ananas (senza zuccheri) o 1 mela')],[]),
@@ -3770,7 +3773,7 @@ OPT('m7','spuntino','x','Cioccolato fondente',[X(['fondente'],'20 g','Cioccolato
 PO.e=[
 OPT('e1','cena','carne','Carne bianca con verdure',[CARN('180 g'),VEG(),OIL()],['Cuoci la carne alla piastra o al forno senza olio.','Servi con verdure. Niente pane né gallette.']),
 OPT('e2','cena','pesce','Pesce bianco con verdure',[PESC('230 g'),VEG(),OIL()],['Cuoci il pesce al forno o alla piastra con limone.','Servi con verdure. Niente pane né gallette.']),
-OPT('e3','cena','fl','Fiocchi di latte',[X(['fiocchi_latte'],'175 g','Fiocchi di latte'),OIL()],['Condisci con olio a crudo e spezie.']),
+OPT('e3','cena','fl','Fiocchi di latte',[X(['fiocchi_latte'],'175 g','Fiocchi di latte (Yocca)'),OIL()],['Condisci con olio a crudo e spezie.']),
 OPT('e4','cena','fl','Primo sale senza lattosio',[X(['primo_sale'],'100 g','Primo sale senza lattosio (quantità stimata)'),OIL()],['La dose non è scritta nel piano: 100 g è una stima, modificabile.']),
 OPT('e5','cena','fl','Parmigiano, bresaola e rucola',[X(['parmigiano'],'50 g','Parmigiano 36 mesi'),X(['bresaola'],'100 g','Bresaola'),X(['rucola'],'60 g','Rucola'),OIL()],['Componi il piatto con rucola, bresaola e scaglie di parmigiano.'],{cap:1}),
 OPT('e6','cena','fl','Ceci in insalata o con verdure cotte',[X(['ceci'],'150 g sgocciolati','Ceci sgocciolati'),VEG('150 g','Verdure cotte (a scelta)'),OIL()],['Condisci i ceci ad insalata o uniscili a verdure cotte.']),
@@ -3813,6 +3816,13 @@ function planWeek(seed,act){
     var po=pickOpt(cand,used,r,tt);if(po&&po.type==='uova')uova++;d.p=po?po.id:null;
     days.push(d);
   }
+  var hasP=function(a){return days.some(function(x){return a.indexOf(x.p)>-1})};
+  if(optOk(PALL.pa5)&&!hasP(['pa5'])){var c1=[];days.forEach(function(x,j){if(act.indexOf(j)>-1&&x.p!=='pa4')c1.push(j)});if(c1.length)days[c1[Math.floor(r()*c1.length)]].p='pa5'}
+  if(!hasP(['pa4','pl2'])){
+    var c2=[];days.forEach(function(x,j){if(act.indexOf(j)<0&&x.p!=='pa5')c2.push(j)});
+    if(optOk(PALL.pl2)&&c2.length)days[c2[Math.floor(r()*c2.length)]].p='pl2';
+    else if(optOk(PALL.pa4)){var c3=[];days.forEach(function(x,j){if(act.indexOf(j)>-1&&x.p!=='pa5')c3.push(j)});if(c3.length)days[c3[Math.floor(r()*c3.length)]].p='pa4'}
+  }
   return days;
 }
 var PS=store.get('plan',null);
@@ -3823,22 +3833,58 @@ function slotRec(d,s){var o=slotOpt(d,s);return o?inst(o,d):null}
 function dayNut(d){var T={k:0,p:0,c:0,f:0,fi:0,sa:0};['c','s','p','m','e'].forEach(function(s){var r=slotRec(d,s);if(r){var t=recNut(r).T;T.k+=t.k;T.p+=t.p;T.c+=t.c;T.f+=t.f;T.fi+=t.fi;T.sa+=t.sa}});return T}
 function rowsTxt(r){var N=recNut(r);return N.rows.filter(function(w){return w.id!=='olio'}).map(function(w){return w.l.replace(/ \(.*\)/,'')+' '+w.g+' g'}).join(' · ')}
 var PT='menu',PD=0;
-function qtyTxt(id,g){var t=g>=1000?(Math.round(g/100)/10).toString().replace('.',',')+' kg':Math.round(g/5)*5+' g';if(id==='olio')t+=' (circa '+Math.round(g/0.91/10)*10+' ml)';return t}
+function qtyTxt(id,g){
+  var n,pl=function(a,b,c){return a+' '+(a===1?b:c)};
+  if(id==='uova'){n=Math.max(1,Math.round(g/60));return pl(n,'uovo','uova')}
+  if(id==='spremuta'){n=Math.max(1,Math.ceil(g/80-0.05));return pl(n,'arancia','arance')}
+  if(id==='limoni'){return pl(Math.round(g),'limone','limoni')}
+  if(id==='budino'){n=Math.max(1,Math.round(g/200));return pl(n,'vasetto','vasetti')}
+  if(id==='yogurt_greco'||id==='yogurt_frutta'){n=Math.max(1,Math.ceil(g/150-0.05));return pl(n,'vasetto','vasetti')+' da 150 g'}
+  if(id==='mele'){n=Math.max(1,Math.round(g/150));return pl(n,'mela','mele')}
+  if(id==='te')return '1 confezione';
+  if(id==='latte'||id==='latte_avena'||id==='succo_ananas'||id==='succo_mirtillo'){var ml=Math.max(10,Math.round(g/10)*10);return ml>=1000?(Math.round(ml/100)/10).toString().replace('.',',')+' L':ml+' ml'}
+  var t=g>=1000?(Math.round(g/100)/10).toString().replace('.',',')+' kg':Math.round(g/5)*5+' g';if(id==='olio')t+=' (circa '+Math.round(g/0.91/10)*10+' ml)';return t}
+function shopN(){var n=PS&&PS.nd?+PS.nd:7;return Math.max(1,Math.min(14,n))}
+function todayIdx(){return (new Date().getDay()+6)%7}
+function shopSt(){return PS&&PS.st!=null?+PS.st:todayIdx()}
+function shopDays(){var a=[],s=shopSt(),n=shopN();for(var k=0;k<n;k++)a.push((s+k)%7);return a}
+var MESI=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+function shopRange(){
+  var t=new Date();t.setHours(12,0,0,0);var a=new Date(t.getTime()+((shopSt()-todayIdx()+7)%7)*864e5),b=new Date(a.getTime()+(shopN()-1)*864e5);
+  var f=function(x){return DAYS[(x.getDay()+6)%7]+' '+x.getDate()+' '+MESI[x.getMonth()]};
+  return shopN()===1?f(a):f(a)+' → '+f(b)}
+var BRN={spremuta:'Arance (per la spremuta)',latte:'Latte senza lattosio Granarolo G+ (bottiglia celeste)',biscotti:'Biscotti integrali o senza zucchero (Misura, Galbusera magretti, Alce Nero, Probios)',marmellata:'Marmellata senza zucchero (Hero o Zuegg Light)',fiocchi_latte:'Fiocchi di latte (Yocca)',cacao:'Cacao amaro (Perugina)',yogurt_greco:'Yogurt greco Fage 0%, 0,1% o 2%',budino:'Budino proteico (Ehrmann, Naturelle Conad o Elite)'};
 function shopAgg(){
-  var A={};
-  for(var d=0;d<7;d++)['c','s','p','m','e'].forEach(function(s){var r=slotRec(d,s);if(!r)return;recNut(r).rows.forEach(function(w){
+  var A={},nd=shopN();
+  shopDays().forEach(function(d){['c','s','p','m','e'].forEach(function(s){var r=slotRec(d,s);if(!r)return;recNut(r).rows.forEach(function(w){
     var src=r.ings[w.i],k=src.grp||w.id,cat=(ID[w.id]&&ID[w.id].c)||'dispensa';
     var nm=src.grp||(src.l&&src.g.length===1?src.l:(ID[w.id]?ID[w.id].n:w.l));
+    if(BRN[w.id])nm=BRN[w.id];
     if(!A[k])A[k]={k:k,n:nm,c:cat,g:0,id:w.id};A[k].g+=w.g;
-  })});
-  return Object.keys(A).map(function(k){return A[k]});
+  })})});
+  var out=Object.keys(A).map(function(k){return A[k]});
+  out.push({k:'limoni',n:'Limoni (per l\'acqua)',c:'frutta',g:nd,id:'limoni'});
+  return out;
 }
-var SCATS=[['Carne e pesce',['carni','pesce']],['Latticini e uova',['latticini']],['Verdura e frutta',['verdure','frutta']],['Cereali e legumi',['cereali','legumi']],['Dispensa',['dispensa']]];
-function spesaTxt(){
-  var A=shopAgg(),h='Spesa della settimana (piano '+PLAN.doc+')\n';
-  SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1});if(!it.length)return;h+='\n'+c[0]+'\n';it.sort(function(a,b){return a.n<b.n?-1:1}).forEach(function(a){h+='- '+a.n+': '+qtyTxt(a.id,a.g)+'\n'});});
-  return h+'\nAcqua: almeno 14 litri (2 al giorno), limoni per l\'acqua\n';
+var SCATS=[['Carne e pesce',['carni','pesce'],'🥩'],['Latticini e uova',['latticini'],'🥚'],['Verdura e frutta',['verdure','frutta'],'🥦'],['Cereali e legumi',['cereali','legumi'],'🌾'],['Dispensa',['dispensa'],'🧂']];
+function shopModel(only){
+  var A=shopAgg(),sk=PS.sp||{},cats=[];
+  SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1&&!(only&&sk[a.k])});if(!it.length)return;
+    it.sort(function(a,b){return a.n<b.n?-1:1});cats.push({n:c[0],ic:c[2],items:it.map(function(a){return [a.n,qtyTxt(a.id,a.g)]})})});
+  return {cats:cats,water:shopN()*2}
 }
+function waTxt(only){
+  var M=shopModel(only),nd=shopN();if(!M.cats.length)return '';
+  var t='*🛒 Spesa · '+nd+(nd===1?' giorno':' giorni')+'*\n_'+shopRange()+'_\n';
+  M.cats.forEach(function(c){t+='\n*'+c.ic+' '+c.n+'*\n';c.items.forEach(function(i){t+='▫️ '+i[0]+' – '+i[1]+'\n'})});
+  t+='\n*💧 Acqua*\n▫️ Acqua liscia – '+M.water+' litri\n\n_Quantità per 1 persona, dal piano della Dott.ssa Bordignon_';
+  return t;
+}
+function waPrev(only){
+  var M=shopModel(only),h='';
+  M.cats.forEach(function(c){h+='<b>'+esc(c.n)+'</b><br>';c.items.forEach(function(i){h+='▫ '+esc(i[0])+' – '+esc(i[1])+'<br>'});h+='<br>'});
+  return h+'<b>Acqua</b><br>▫ Acqua liscia – '+M.water+' litri'}
+function spesaTxt(){return waTxt(false)}
 function menuTxt(){
   var h='Menu settimanale (piano '+PLAN.doc+')\n';
   for(var d=0;d<7;d++){h+='\n'+DAYL[d]+'\n';['c','s','p','m','e'].forEach(function(s){var o=slotOpt(d,s);if(o)h+='- '+SLOTN[s]+': '+o.n+' ('+rowsTxt(slotRec(d,s))+')\n'});}
@@ -3869,14 +3915,22 @@ renderPia=function(){
     h+='<div class="card"><b>Frequenze del piano</b><div class="nsm">Cena: carne '+cnt.carne+' (piano 2) · formaggio o legumi '+cnt.fl+' (piano 2) · pesce bianco '+cnt.pesce+' (piano 3)<br>Pranzo con cereale: '+cnt.act+' (piano 2)</div></div>';
     h+='<div class="row"><button class="btn" id="pRegen">🎲 Rigenera la settimana</button><button class="btn sec" id="pCopyM">📋 Copia menu</button></div>';
   }else if(PT==='spesa'){
-    var A=shopAgg(),sk=PS.sp||{};
-    h+='<div class="card"><b>Spesa per 7 giorni</b><div class="nsm">Quantità totali dal menu di questa settimana (1 persona), compresi gli sprechi minimi. Cambiano se ritocchi le dosi.</div>';
+    var A=shopAgg(),sk=PS.sp||{},nd=shopN(),only=!!PS.only;
+    h+='<div class="card"><b>Per quanti giorni?</b><div class="nds"><button type="button" class="ndb" data-ndv="-1">−</button><span class="ndn">'+nd+'</span><button type="button" class="ndb" data-ndv="1">+</button><span class="nsm">giorni (da 1 a 14)</span></div>'
+     +'<div class="pdays">'+[1,3,5,7,10,14].map(function(n){return '<button type="button" class="pdb'+(nd===n?' on':'')+'" data-nd="'+n+'">'+n+'</button>'}).join('')+'</div>'
+     +'<div class="nsm" style="margin-top:8px"><b>Parti da</b></div><div class="pdays">'+DAYS.map(function(n,i){return '<button type="button" class="pdb'+(shopSt()===i?' on':'')+'" data-st="'+i+'">'+n+'</button>'}).join('')+'</div>'
+     +'<div class="nsm">'+shopRange()+(nd>7?'. Oltre 7 giorni il menu si ripete.':'')+'</div></div>';
+    h+='<div class="card"><b>Spesa · '+nd+(nd===1?' giorno':' giorni')+'</b><div class="nsm">Quantità per 1 persona dal menu dei giorni scelti. Cambiano se ritocchi le dosi. Le marche sono quelle scritte dalla dottoressa: se un prodotto cambia ricetta, conta l\'etichetta.</div>';
     SCATS.forEach(function(c){var it=A.filter(function(a){return c[1].indexOf(a.c)>-1});if(!it.length)return;
       h+='<h3 class="pcat">'+c[0]+'</h3>';
       it.sort(function(a,b){return a.n<b.n?-1:1}).forEach(function(a){h+='<button type="button" class="chk2'+(sk[a.k]?' on':'')+'" data-sk="'+esc(a.k)+'"><i></i><span>'+esc(a.n)+'</span><b>'+qtyTxt(a.id,a.g)+'</b></button>'});
     });
-    h+='<h3 class="pcat">Altro</h3><div class="chk2 st0"><i></i><span>Acqua liscia, con limone spremuto</span><b>14 litri</b></div></div>';
-    h+='<div class="row"><button class="btn" id="pCopyS">📋 Copia lista</button><button class="btn sec" id="pHave">Segna quello che ho già</button></div>';
+    h+='<h3 class="pcat">Altro</h3><div class="chk2 st0"><i></i><span>Acqua liscia</span><b>'+(nd*2)+' litri</b></div></div>';
+    h+='<div class="card"><b>Condividi la lista</b><div class="seg2" style="margin:8px 0"><button type="button" class="'+(only?'':'on')+'" data-only="0">Tutta la lista</button><button type="button" class="'+(only?'on':'')+'" data-only="1">Solo quello che manca</button></div>'
+     +'<div class="nsm">"Solo quello che manca" salta le voci che hai spuntato come già in casa.</div>'
+     +'<div class="alert y">Controlla le quantità prima di inviarle: sono calcolate dal menu e valgono per 1 persona.</div>'
+     +'<button class="btn wab" id="pWa">Invia su WhatsApp</button><button class="btn sec" id="pCopyS">Copia il testo</button><button class="btn sec" id="pHave">Segna quello che ho già</button>'
+     +'<details class="wad"><summary>Anteprima del messaggio</summary><div class="wap">'+waPrev(only)+'</div></details></div>';
   }else{
     h+='<div class="card"><b>Regole del piano</b><ul class="pl">'+PLAN.rules.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
     h+='<div class="card"><b>Da evitare</b><ul class="pl no">'+PLAN.avoid.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><div class="nsm">Nell\'app sono esclusioni: "Posso mangiarlo?" le segna "Meglio di no". Le trovi nel Profilo.</div></div>';
@@ -3913,7 +3967,12 @@ document.addEventListener('click',function(e){
   if((b=t.closest('[data-slot]'))){planSheet(PD,b.getAttribute('data-slot'));return}
   if(t.closest('#pRegen')){PS.seed=(PS.seed*7+13)%90001+11;genMenu();renderPia();return}
   if(t.closest('#pCopyM')){copy(menuTxt());return}
-  if(t.closest('#pCopyS')){copy(spesaTxt());return}
+  if(t.closest('#pCopyS')){var tx0=waTxt(!!PS.only);if(!tx0){toast('Hai già tutto in casa');return}copy(tx0);return}
+  if(t.closest('#pWa')){var tx=waTxt(!!PS.only);if(!tx){toast('Hai già tutto in casa');return}var w=window.open('https://wa.me/?text='+encodeURIComponent(tx),'_blank');if(!w){copy(tx);toast('Non riesco ad aprire WhatsApp: ho copiato il testo')}return}
+  if((b=t.closest('[data-ndv]'))){PS.nd=Math.max(1,Math.min(14,shopN()+(+b.getAttribute('data-ndv'))));PS.sp={};savePS();renderPia();return}
+  if((b=t.closest('[data-nd]'))){PS.nd=+b.getAttribute('data-nd');PS.sp={};savePS();renderPia();return}
+  if((b=t.closest('[data-st]'))){PS.st=+b.getAttribute('data-st');PS.sp={};savePS();renderPia();return}
+  if((b=t.closest('[data-only]'))){PS.only=b.getAttribute('data-only')==='1';savePS();renderPia();return}
   if((b=t.closest('[data-sk]'))){var key=b.getAttribute('data-sk');PS.sp=PS.sp||{};PS.sp[key]=!PS.sp[key];savePS();renderPia();return}
   if(t.closest('#pHave')){PS.sp=PS.sp||{};shopAgg().forEach(function(a){if(pantry.has(a.id))PS.sp[a.k]=true});savePS();renderPia();return}
   if(t.closest('#pOff')){PS.on=false;savePS();renderPia();return}
